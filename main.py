@@ -28,6 +28,8 @@ def objections(rule):
         yield "the first sentence is the rule, with the microwave in it"
     if "Italy" not in story:
         yield "the second sentence says what the sauce was taken for"
+    if not story.endswith("yours."):
+        yield "the sign stops at the kind question"
 
 
 def main():
